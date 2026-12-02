@@ -6,92 +6,117 @@
   <title>Pooja Padavala | Portfolio</title>
   <style>
     :root {
-      --bg: #ffffff;
-      --text: #111827;
-      --muted: #6b7280;
-      --accent: #2563eb;
-      --border: #e5e7eb;
+      --bg: #faf9f6;           /* Classic warm off-white */
+      --text: #1e293b;         /* Deep slate charcoal */
+      --muted: #475569;        /* Soft slate */
+      --accent: #1d4ed8;       /* Classic royal blue */
+      --card-blue: #f0f4f8;    /* Soft powder blue */
+      --card-sage: #f2f6f3;    /* Light sage tint */
+      --card-sand: #f7f4ee;    /* Warm alabaster/sand */
+      --border: #e2e8f0;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
       text-align: center;
-      padding: 3rem 1.5rem;
+      padding: 3.5rem 1.5rem;
     }
     main {
-      max-width: 600px;
+      max-width: 680px;
       width: 100%;
     }
     header {
       margin-bottom: 2.5rem;
     }
     h1 {
-      font-size: 1.9rem;
+      font-size: 1.95rem;
       font-weight: 700;
       letter-spacing: -0.02em;
+      color: #0f172a;
     }
     .subtitle {
       color: var(--muted);
-      margin: 0.4rem 0 1rem;
-      font-size: 1rem;
+      margin: 0.45rem 0 1.1rem;
+      font-size: 1.02rem;
     }
     .links {
       display: flex;
       justify-content: center;
-      gap: 1.25rem;
+      gap: 1.4rem;
     }
     .links a {
       color: var(--accent);
       text-decoration: none;
       font-weight: 500;
       font-size: 0.95rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      transition: background 0.2s;
     }
-    .links a:hover { text-decoration: underline; }
+    .links a:hover {
+      background: #e0e7ff;
+    }
     section {
       margin-bottom: 2.25rem;
     }
     h2 {
       font-size: 0.85rem;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.09em;
       color: var(--muted);
       margin-bottom: 1rem;
-    }
-    .item {
-      margin-bottom: 1.1rem;
-    }
-    .item h3 {
-      font-size: 1.05rem;
       font-weight: 600;
     }
-    .item p {
-      font-size: 0.92rem;
+    .box {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+    }
+    .box.blue { background: var(--card-blue); border-color: #dbeafe; }
+    .box.sage { background: var(--card-sage); border-color: #dce8e0; }
+    .box.sand { background: var(--card-sand); border-color: #ebe4d5; }
+
+    .box h3 {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: #0f172a;
+    }
+    .meta {
+      font-size: 0.84rem;
       color: var(--muted);
-      margin-top: 0.2rem;
+      margin: 0.2rem 0 0.55rem;
+      font-weight: 500;
+    }
+    .box p {
+      font-size: 0.94rem;
+      color: var(--text);
     }
     .skills {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 0.5rem;
+      gap: 0.55rem;
     }
     .skills span {
-      border: 1px solid var(--border);
-      padding: 0.25rem 0.65rem;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 0.3rem 0.75rem;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.86rem;
+      color: var(--text);
     }
     footer {
-      margin-top: 2rem;
-      font-size: 0.82rem;
+      margin-top: 2.5rem;
+      font-size: 0.84rem;
       color: var(--muted);
     }
   </style>
@@ -101,54 +126,83 @@
   <main>
     <header>
       <h1>Padavala Pooja Naga Venkata Lakshmi</h1>
-      <p class="subtitle">CS Undergrad at VIT-AP &bull; Software &amp; AI Developer</p>
+      <p class="subtitle">Computer Science Undergraduate at VIT-AP &bull; Software &amp; AI Developer</p>
       <div class="links">
         <a href="mailto:poojapadavala@gmail.com">Email</a>
-        <a href="https://github.com/pooja" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com/in/pooja" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/poojapadavala-beep" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/pooja-padavala-9a7b8b312/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </header>
 
     <section>
+      <h2>About</h2>
+      <div class="box sand">
+        <p>
+          CS undergraduate (B.Tech, Expected 2028) with a strong foundation in data structures, algorithms, and full-stack development. 
+          Experienced in building independent AI and IoT solutions alongside technical writing and editorial leadership.
+        </p>
+      </div>
+    </section>
+
+    <section>
       <h2>Projects</h2>
-      <div class="item">
+      <div class="box blue">
         <h3>AI Cabin Guardian</h3>
-        <p>IoT &amp; neural network system for real-time cabin climate monitoring and safety alerts.</p>
+        <div class="meta">IoT Sensors &bull; Neural Networks &bull; Real-Time Systems</div>
+        <p>
+          Built an AI-powered cabin monitoring and safety-assistance system that tracks real-time temperature and humidity levels, 
+          triggers automated alerts, and optimizes adaptive energy management.
+        </p>
       </div>
-      <div class="item">
+      <div class="box blue">
         <h3>NeuroTrust</h3>
-        <p>Explainable deep learning model for early Mild Cognitive Impairment (MCI) MRI screening.</p>
+        <div class="meta">Deep Learning &bull; Explainable AI &bull; Medical Imaging</div>
+        <p>
+          Developing an explainable deep learning model to screen brain MRI scans for early signs of Mild Cognitive Impairment (MCI), 
+          incorporating confidence estimation to communicate prediction uncertainty.
+        </p>
       </div>
     </section>
 
     <section>
-      <h2>Core Stack</h2>
-      <div class="skills">
-        <span>Python</span>
-        <span>Java</span>
-        <span>JavaScript</span>
-        <span>React.js</span>
-        <span>Node.js</span>
-        <span>Django REST</span>
-        <span>SQL</span>
-        <span>Git</span>
+      <h2>Technical Skills</h2>
+      <div class="box sage">
+        <div class="skills">
+          <span>Python</span>
+          <span>Java</span>
+          <span>C</span>
+          <span>JavaScript</span>
+          <span>SQL</span>
+          <span>React.js</span>
+          <span>Node.js &amp; Express</span>
+          <span>Django REST</span>
+          <span>PostgreSQL &amp; MySQL</span>
+          <span>Git &amp; Postman</span>
+        </div>
       </div>
     </section>
 
     <section>
-      <h2>Highlights</h2>
-      <div class="item">
-        <h3>B.Tech in CSE &mdash; VIT-AP University (2028)</h3>
-        <p>CGPA: 7.73/10 &bull; AWS Certified Cloud Practitioner</p>
-      </div>
-      <div class="item">
+      <h2>Experience &amp; Credentials</h2>
+      <div class="box sand">
         <h3>Secretary &mdash; VIT-AP Newspaper Club</h3>
-        <p>Editorial leadership &amp; content strategy (Sep 2026 &ndash; Present)</p>
+        <div class="meta">September 2026 &ndash; Present</div>
+        <p>Lead editorial planning, club coordination, and faculty communication for timely campus newspaper releases.</p>
+      </div>
+      <div class="box sand">
+        <h3>Content Writer Intern &mdash; In Amigos Foundation</h3>
+        <div class="meta">June 2025</div>
+        <p>Conducted audience research and authored structured short-form and long-form outreach content.</p>
+      </div>
+      <div class="box blue">
+        <h3>Education &amp; Certification</h3>
+        <div class="meta">VIT-AP University &bull; Expected 2028</div>
+        <p>B.Tech in Computer Science and Engineering (CGPA: 7.73/10) &bull; <strong>AWS Certified Cloud Practitioner</strong> (Oct 2026)</p>
       </div>
     </section>
 
     <footer>
-      &copy; 2026 Pooja Padavala
+      &copy; 2026 Pooja Padavala &bull; Vijayawada, India
     </footer>
   </main>
 
